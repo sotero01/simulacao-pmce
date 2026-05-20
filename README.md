@@ -2,7 +2,7 @@
 
 Simulador interativo do resultado da Prova Objetiva do Concurso Público para **Soldado da Polícia Militar do Ceará (PMCE)** — Edital Nº 002/2025 · SSPDS/AESP.
 
-🔗 **[Acesse a simulação aqui](https://seu-usuario.github.io/simulacao-pmce/)**
+🔗 **[Acesse a simulação aqui](https://github.com/sotero01/simulacao-pmce.git)**
 
 ---
 
